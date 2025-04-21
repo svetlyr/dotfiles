@@ -1,0 +1,6 @@
+theme = Horizon
+
+font-family = "Hack Nerd Font Mono"
+
+cursor-style = underline
+shell-integration-features = no-cursor
