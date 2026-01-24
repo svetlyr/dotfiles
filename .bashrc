@@ -24,18 +24,7 @@ if [ -d "$FNM_PATH" ]; then
 fi
 
 sys-up() {
-    if ! command -v dnf &>/dev/null; then
-        echo "dnf is not installed."
-        return 1
-    fi
-
-    if ! command -v flatpak &>/dev/null; then
-        echo "flatpak is not installed."
-        return 1
-    fi
-
     sudo dnf update -y
-
     sudo flatpak update -y
 }
 
