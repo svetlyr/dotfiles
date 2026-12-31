@@ -1,0 +1,72 @@
+onboarding = false
+
+# Horizon Dark, matching the Ghostty "Horizon" theme and horizon.nvim.
+[theme]
+name = "terminal"
+
+[theme.custom]
+panel_bg = "#1c1e26"
+active_row_bg = "#232530"
+selection_bg = "#2e303e"
+surface0 = "#2e303e"
+surface1 = "#44475d"
+surface_dim = "#1a1c23"
+overlay0 = "#686b8e"
+overlay1 = "#9fa2c6"
+text = "#d5d8da"
+subtext0 = "#bbbbbb"
+accent = "#8b8eae"
+mauve = "#b877db"
+green = "#29d398"
+yellow = "#fab795"
+red = "#e95678"
+blue = "#26bbd9"
+teal = "#59e1e3"
+peach = "#f09483"
+
+[ui]
+agent_panel_sort = "spaces"
+
+[ui.sound]
+enabled = false
+
+[keys]
+prefix = "cmd+b"
+new_tab = "cmd+t"
+close_tab = "cmd+w"
+next_tab = ["cmd+shift+]", "ctrl+tab"]
+previous_tab = ["cmd+shift+[", "ctrl+shift+tab"]
+switch_tab = "cmd+1..9"
+switch_workspace = "ctrl+1..9"
+new_workspace = "cmd+n"
+workspace_picker = "cmd+p"
+next_agent = "cmd+]"
+previous_agent = "cmd+["
+split_vertical = "cmd+d"
+split_horizontal = "cmd+shift+d"
+close_pane = "cmd+shift+w"
+zoom = "cmd+shift+enter"
+focus_pane_left = "cmd+alt+left"
+focus_pane_right = "cmd+alt+right"
+focus_pane_up = "cmd+alt+up"
+focus_pane_down = "cmd+alt+down"
+rename_tab = "f2"
+rename_workspace = "shift+f2"
+
+[[keys.command]]
+key = "cmd+e"
+type = "plugin_action"
+command = "chmarax.herdr-nvim.toggle"
+description = "nvim sidebar"
+
+[[keys.command]]
+key = "cmd+o"
+type = "plugin_action"
+command = "chmarax.herdr-nvim.pick-file"
+description = "open file from agent output"
+
+[[keys.command]]
+key = "cmd+g"
+type = "shell"
+command = "$HOME/.config/herdr/switch-diff.sh"
+description = "switch between agent and diff view"

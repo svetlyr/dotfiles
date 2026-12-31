@@ -1,0 +1,6 @@
+{
+  "name": "usage-line",
+  "version": "0.1.0",
+  "description": "Status line: tokens the session spent, and how full the 5-hour and weekly limits are",
+  "types": "./types/index.d.ts"
+}
